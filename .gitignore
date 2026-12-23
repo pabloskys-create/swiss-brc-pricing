@@ -1,0 +1,25 @@
+# Term sheets are the issuers' documents: PDFs never go into the repo, wherever they are.
+*.[pP][dD][fF]
+
+# In data/, everything is local except the files listed here.
+/data/*
+!/data/README.md
+!/data/brc_terms.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

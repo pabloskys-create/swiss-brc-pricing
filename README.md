@@ -118,7 +118,8 @@ same volatility for every share and correlations of 0.3, 0.5 and 0.7, to show th
   More generally, leaving out the three largest daily moves of each share turns four of the five positive
   margins negative.
 - **Fixing prices.** The initial levels match the closing price for most shares. Lonza differs by 2.2%, Sandoz
-  (Vontobel) by 1.0% and Cembra and Geberit by up to 0.2%. The likely reason is a fixing during the day.
+  (Vontobel) by 1.0% and Cembra and Geberit by up to 0.2%. Their term sheets explain it: the levels were fixed
+  in the morning (at 09:40 for the ZKB product and at 08:53 for Vontobel), not at the close.
 - **Dividends** are unknown in advance and approximated by a constant yield.
 - **Interest rates** are flat at zero instead of a SARON curve.
 - **Issuer credit risk.** A BRC is unsecured debt. Each 1% of credit spread adds roughly one point per

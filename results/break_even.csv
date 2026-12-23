@@ -1,0 +1,7 @@
+isin,issuer,product,years,break_even_vol,low,high,max_distribution_fee,vol_covering_fee
+CH1512001905,Bank Vontobel AG,6.00% p.a. BRC on Sandoz,1.01000,0.27068,0.25402,0.27068,,
+CH1505573969,"Leonteq Securities AG, Guernsey Branch",8.86% p.a. Callable BRC on Temenos,1.50000,0.25617,0.23913,0.25617,0.01002,0.27612
+CH1526275529,"UBS AG, London Branch",12.75% p.a. Callable BRC on Alstom / Siemens / Stadler,1.00000,0.30618,0.29753,0.30618,0.00000,0.30618
+CH1559730325,"Bank Julius Baer & Co. Ltd., Guernsey Branch",10.10% p.a. Autocallable BRC on Sandoz,1.51000,0.27100,0.25456,0.27100,0.00998,0.29330
+CH1560444858,Zürcher Kantonalbank Finance (Guernsey) Limited,5.74% p.a. Last Look BRC on Cembra / Geberit / Lonza,1.00000,0.22903,0.21776,0.22903,0.00000,0.22903
+CH1446520277,Zürcher Kantonalbank Finance (Guernsey) Limited,7.96% p.a. Autocallable BRC on ABB / Bucher / SIG,1.01000,0.23711,0.22877,0.23711,0.01247,0.24833

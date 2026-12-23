@@ -27,7 +27,7 @@ def test_package_is_installed():
 @needs_git
 @pytest.mark.parametrize(
     "path",
-    ["data/term_sheets/example.pdf", "example.PDF", "notebooks/example.pdf", "data/prices.csv"],
+    ["data/term_sheets/example.pdf", "example.PDF", "notebooks/example.pdf", "data/prices/x.csv"],
 )
 def test_private_files_are_ignored(path):
     # returncode 0 = ignored, 1 = not ignored
@@ -35,8 +35,9 @@ def test_private_files_are_ignored(path):
 
 
 @needs_git
-def test_extracted_parameters_are_not_ignored():
-    assert git("check-ignore", "--no-index", "-q", "data/brc_terms.csv").returncode == 1
+@pytest.mark.parametrize("name", ["brc_terms", "brc_underlyings", "market_inputs", "correlations"])
+def test_extracted_parameters_are_not_ignored(name):
+    assert git("check-ignore", "--no-index", "-q", f"data/{name}.csv").returncode == 1
 
 
 @needs_git

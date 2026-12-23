@@ -1,0 +1,13 @@
+isin,underlying,hist_vol,div_yield,vol_window,as_of,fixing_close,source
+CH1512001905,Sandoz,0.3066,0.0089,250,2026-02-20,67.04,"Yahoo Finance, daily prices before the initial fixing"
+CH1505573969,Temenos,0.4002,0.0158,250,2026-01-06,82.4,"Yahoo Finance, daily prices before the initial fixing"
+CH1526275529,Alstom,0.4403,0.0,250,2026-02-18,29.6,"Yahoo Finance, daily prices before the initial fixing"
+CH1526275529,Siemens,0.3356,0.0219,250,2026-02-18,244.8,"Yahoo Finance, daily prices before the initial fixing"
+CH1526275529,Stadler Rail,0.3366,0.0097,250,2026-02-18,20.52,"Yahoo Finance, daily prices before the initial fixing"
+CH1559730325,Sandoz,0.2981,0.0113,250,2026-06-23,70.5,"Yahoo Finance, daily prices before the initial fixing"
+CH1560444858,Cembra,0.2074,0.058,250,2026-05-28,96.75,"Yahoo Finance, daily prices before the initial fixing"
+CH1560444858,Geberit,0.1938,0.0256,250,2026-05-28,505.0,"Yahoo Finance, daily prices before the initial fixing"
+CH1560444858,Lonza,0.213,0.0102,250,2026-05-28,502.2,"Yahoo Finance, daily prices before the initial fixing"
+CH1446520277,ABB,0.2807,0.0189,250,2025-07-11,47.54,"Yahoo Finance, daily prices before the initial fixing"
+CH1446520277,Bucher,0.2276,0.0271,250,2025-07-11,406.5,"Yahoo Finance, daily prices before the initial fixing"
+CH1446520277,SIG,0.2832,0.0327,250,2025-07-11,14.99,"Yahoo Finance, daily prices before the initial fixing"

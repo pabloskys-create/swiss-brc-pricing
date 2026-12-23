@@ -1,0 +1,7 @@
+isin,product,hist_vols,margin,margin_vol_minus_5,margin_vol_plus_5,margin_pa,vega_per_vol_point,margin_with_1pct_credit_spread,max_distribution_fee
+CH1512001905,6.00% p.a. BRC on Sandoz,30.7%,0.02119,-0.00850,0.04896,0.02096,0.00577,0.03094,
+CH1505573969,8.86% p.a. Callable BRC on Temenos,40.0%,0.07199,0.04740,0.09600,0.04813,0.00486,0.08228,0.01002
+CH1526275529,12.75% p.a. Callable BRC on Alstom / Siemens / Stadler,44.0% / 33.6% / 33.7%,0.05848,0.01731,0.09977,0.05848,0.00824,0.06571,0.00000
+CH1559730325,10.10% p.a. Autocallable BRC on Sandoz,29.8%,0.01201,-0.01138,0.03103,0.00794,0.00417,0.01963,0.00998
+CH1560444858,5.74% p.a. Last Look BRC on Cembra / Geberit / Lonza,20.7% / 19.4% / 21.3%,-0.02089,-0.04985,0.02519,-0.02089,0.00790,-0.01073,0.00000
+CH1446520277,7.96% p.a. Autocallable BRC on ABB / Bucher / SIG,28.1% / 22.8% / 28.3%,0.03413,-0.01780,0.08744,0.03395,0.01084,0.04245,0.01247

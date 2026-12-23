@@ -5,6 +5,9 @@
 /data/*
 !/data/README.md
 !/data/brc_terms.csv
+!/data/brc_underlyings.csv
+!/data/market_inputs.csv
+!/data/correlations.csv
 
 # Python
 __pycache__/

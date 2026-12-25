@@ -15,7 +15,8 @@ unless it is explicitly added. `tests/test_repo_rules.py` checks this.
 ## How the terms were extracted
 
 An LLM read the public documents on 23 December 2026 and the values were typed into the CSV
-files. They have **not** yet been compared by eye with the PDFs. `brc_pricing.terms.audit` checks
+files. So far only the main values of `CH1560444858` have been compared by eye with the PDF.
+`brc_pricing.terms.audit` checks
 that each sheet agrees with itself: levels against percentages, ratios against strikes, coupons
 against the 30/360 day count, tax components against the coupon, and the order of the dates.
 

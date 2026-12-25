@@ -23,6 +23,14 @@ Carlo and compares the result with the issue price.
 
 Six products from five issuers, issued between July 2025 and June 2026.
 
+- **Historical volatility cannot settle the margin.** The estimates go from -2.1% to 7.2% of nominal and five
+  of the six are positive. Leaving out the three most extreme days of each share turns four of those five
+  negative.
+- **The break-even volatility is the firmer result.** It still depends on the model, but not on a volatility
+  estimate. It goes from 22.9% to 30.6%.
+- **The coupon alone says little.** Two Sandoz products from different issuers pay 6% and 10.1% a year, and
+  both break even at a volatility of 27.1%.
+
 <!-- results:start -->
 **Break-even volatility** (no volatility data needed): the volatility at which the issue price equals the model value.
 
@@ -55,8 +63,6 @@ How to read this:
   belongs in the price is above the break-even, the product was issued above its model value.
 - **The margin is a range.** For the two Sandoz products, five volatility points are enough to change
   its sign. A single number would hide that.
-- **Two Sandoz products from different issuers break even at almost the same volatility**, although
-  their coupons are 6% and 10.1% a year. The coupon alone says little about how good a product is.
 - The range over assumptions comes from an issuer credit spread between 0% and 1%.
 - **A negative margin does not mean that the issuer gave money away.** It suggests that historical volatility
   was below the volatility the issuer used.
@@ -92,6 +98,7 @@ Every piece is compared with something known (`pytest`):
 | Autocall | Bivariate normal formula with one date; backward integration with three |
 | Issuer call | Backward integration |
 | Extracted terms | Internal consistency of each term sheet and ISIN check digits |
+| Initial share levels | Yahoo closing prices: 8 of 12 are the same, the other 4 were fixed in the morning (see Limitations) |
 
 ## Data and assumptions
 
@@ -122,7 +129,7 @@ same volatility for every share and correlations of 0.3, 0.5 and 0.7, to show th
   in the morning (at 09:40 for the ZKB product and at 08:53 for Vontobel), not at the close.
 - **Dividends** are unknown in advance and approximated by a constant yield.
 - **Interest rates** are flat at zero instead of a SARON curve.
-- **Issuer credit risk.** A BRC is unsecured debt. Each 1% of credit spread adds roughly one point per
+- **Issuer credit risk.** A BRC is unsecured debt. Each 1% of credit spread adds up to about one point per
   year to the margin, and part of that is fair compensation for the risk, not profit.
 - **Quanto.** The UBS product pays in CHF on two shares quoted in EUR. The correlation between those shares
   and the exchange rate is taken as zero.
@@ -130,8 +137,8 @@ same volatility for every share and correlations of 0.3, 0.5 and 0.7, to show th
   depend on its hedging and funding.
 - **Meaning of the margin.** It includes hedging, structuring and distribution costs as well as model
   error. It is not the issuer's net profit.
-- **Extraction.** The terms were read by an LLM and pass the automatic checks, but have not yet been
-  compared by eye with the PDFs.
+- **Extraction.** The terms were read by an LLM and pass the automatic checks. So far the author has compared
+  the main values of one of the six products with its PDF by eye (`CH1560444858`).
 
 ## Setup
 
@@ -170,3 +177,14 @@ tests/               validation against known results, and repo rules
 data/                extracted parameters (issuer PDFs stay local, see data/README.md)
 results/             tables and figure produced by the analysis
 ```
+
+## How this project was built
+
+I chose the question and the scope, set the phases and the validation each one had to pass, and ran the tests
+and the analysis on my own machine. The code, tests and notebooks were written with Claude
+(Anthropic), which also read the term sheets.
+
+## Author
+
+Pablo Carmona Martínez, Data Science and Engineering student at Universidad de Murcia (Erasmus at THI
+Ingolstadt).

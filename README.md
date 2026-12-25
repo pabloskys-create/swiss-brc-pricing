@@ -106,7 +106,7 @@ Every piece is compared with something known (`pytest`):
 |---|---|---|
 | Product terms | `data/brc_terms.csv` | Public term sheets, linked one by one |
 | Volatility, correlation, dividends | `data/market_inputs.csv`, `data/correlations.csv` | Yahoo Finance: 250 daily returns before each initial fixing, dividends of the previous 12 months |
-| CHF rate | 0% | SNB policy rate, [0% since June 2025](https://www.snb.ch/en/) |
+| CHF rate | 0% | SNB policy rate, [0% since June 2025](https://www.snb.ch/en/). The Vontobel term sheet also gives an implied return of 0.00% for its bond part |
 | EUR rate (quanto product) | 1.92% | Interest component of a [EUR product of February 2026](https://data.payoff.ch/termsheets/CH1523732233_en_20260306_011127.pdf), as a proxy |
 | Issuer credit spread | 0% | **Assumption**, varied from 0% to 1% |
 
@@ -137,8 +137,8 @@ same volatility for every share and correlations of 0.3, 0.5 and 0.7, to show th
   depend on its hedging and funding.
 - **Meaning of the margin.** It includes hedging, structuring and distribution costs as well as model
   error. It is not the issuer's net profit.
-- **Extraction.** The terms were read by an LLM and pass the automatic checks. So far the author has compared
-  the main values of one of the six products with its PDF by eye (`CH1560444858`).
+- **Extraction.** The terms were first read by an LLM. The author then compared the main values of all six
+  products with their PDFs, and three of them were also checked against the full text (see `data/README.md`).
 
 ## Setup
 

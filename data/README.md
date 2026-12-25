@@ -15,15 +15,19 @@ unless it is explicitly added. `tests/test_repo_rules.py` checks this.
 ## How the terms were extracted
 
 An LLM read the public documents on 23 December 2026 and the values were typed into the CSV
-files. So far only the main values of `CH1560444858` have been compared by eye with the PDF.
-`brc_pricing.terms.audit` checks
+files. The author then compared the main values of the six products with the PDFs. For `CH1512001905`,
+`CH1559730325` and `CH1446520277`, the stored values were also searched for in the full text of the
+document, and all of them were found. `brc_pricing.terms.audit` checks
 that each sheet agrees with itself: levels against percentages, ratios against strikes, coupons
 against the 30/360 day count, tax components against the coupon, and the order of the dates.
 
 Points of interpretation:
 
 - An empty cell means that the document does not state the value.
-- `CH1512001905`: the issue price is 99% and does not include distribution fees.
+- `CH1512001905`: the issue price is 99%. The document contradicts itself on distribution fees: "Costs and
+  Charges" says that the issue price does not include them, and the legal notice at the end says that
+  commissions are included. The first statement is used here. It does not change the margin, which is
+  measured against the 99%.
 - `CH1526275529`: the barrier is observed from the payment date, not from the initial fixing. The
   document gives an "expiration date", which is used as the final fixing.
 - `CH1559730325`: the document does not give the amount of each coupon. They were computed with
